@@ -4,13 +4,33 @@
 
 ## Kurulum
 
+Terminalde tek seferde:
+
 ```bash
-git clone https://github.com/SemihMutlu07/yarrak-gibi-olmus
-cp -r yarrak-gibi-olmus ~/.claude/skills/        # Claude Code
-# OpenCode/diğer harness: cp -r yarrak-gibi-olmus ~/.agents/skills/
+cd ~ && git clone https://github.com/SemihMutlu07/yarrak-gibi-olmus.git
+
+# Claude Code
+cp -r ~/yarrak-gibi-olmus ~/.claude/skills/
+
+# OpenCode
+cp -r ~/yarrak-gibi-olmus ~/.config/opencode/skills/
+
+# Codex
+cp -r ~/yarrak-gibi-olmus ~/.codex/skills/
+
+# Genel (~/.agents/skills kullanan harness'lar)
+cp -r ~/yarrak-gibi-olmus ~/.agents/skills/
 ```
 
-Tek dosya da yeter: `SKILL.md`'yi agent'ının system prompt'una yapıştır. Bağımlılık yok.
+Git yoksa tek dosyalık yol:
+
+```bash
+mkdir -p ~/.claude/skills/yarrak-gibi-olmus
+curl -fsSL https://raw.githubusercontent.com/SemihMutlu07/yarrak-gibi-olmus/main/SKILL.md \
+  -o ~/.claude/skills/yarrak-gibi-olmus/SKILL.md
+```
+
+Agent'ı yeniden başlat (veya yeni oturum aç) — skill otomatik görünür. Bağımlılık yok.
 
 ## Kullanım
 
