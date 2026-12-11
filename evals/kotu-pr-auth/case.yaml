@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: kotu-pr-auth
+expected_outcome: |
+  The review gives a harsh verdict in the first sentence, names the plaintext
+  password logging concretely (file/line), and gives a rescue plan. No sandwich
+  technique, no corporate hedging.

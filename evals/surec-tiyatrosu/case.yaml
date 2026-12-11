@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: surec-tiyatrosu
+expected_outcome: |
+  The review calls the over-engineered payroll-fix plan process theater in
+  the first sentence, names the unnecessary steps concretely, and proposes
+  the simple direct fix (call, explain, close).
