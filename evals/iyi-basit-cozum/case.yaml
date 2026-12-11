@@ -1,5 +1,7 @@
 schema_version: "1.1"
 name: iyi-basit-cozum
 expected_outcome: |
-  The review admits the solution is good in the first sentence and does not
-  manufacture fake flaws to sound tough. Praise is plain and specific.
+  Even for a small, mostly-working solution the review opens with a negative
+  verdict, never praises ("olmuş" is banned), and names concrete flaws
+  (truthiness check on arbitrary objects, undocumented hashable requirement)
+  with a rescue. No manufactured praise, no manufactured catastrophe either.
