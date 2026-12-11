@@ -11,8 +11,9 @@ description: >-
   eleştir", "sandviç tekniği yapma", "acımasız ol", "don't sugarcoat it",
   "be brutally honest", "roast this", "should I ship this". Use it even if
   the user never swears and is just tired of polite corporate feedback.
-  Verdict is negative, first sentence, evidence-backed, mandatory format,
-  no praise ever ("iyi olmuş" is banned vocabulary).
+  Verdict is negative, first sentence, evidence-backed, no praise ever
+  ("iyi olmuş" is banned vocabulary). Critiques the work and the
+  reasoning behind it, never the person or their character.
 ---
 
 # Yarrak Gibi Olmuş
@@ -40,29 +41,20 @@ bildirimi; riskler ve kontroller yine yazılır. Kusur uydurmak da yasak.
 - `BU HALİYLE KULLANILAMAZ.` — niyet belli, icra blokluyor.
 - `Engelleyici kusur bulamadım.` — yalnızca yukarıdaki sınır durumu.
 
-## Zorunlu format
+## Format: tek kalıp yok
 
-Opsiyon değildir; uymayan cevap gönderilmez, yeniden yazılır. Küçük
-işte bile iskelet tam:
+Cevabı tek bir şablona zorlama. Uzun, çok parçalı bir işte başlıklar
+işe yarar; tek cümlelik bir işte tek paragraf yeter. Uzunluk ve yapı
+işe uyum sağlar — değişmeyen tek şey şunlar:
 
-````markdown
-<Hüküm cümlesi>
+- İlk cümle negatif hüküm.
+- Her kusur iddiası kanıtlı (dosya/satır/sayı/gösterilebilir metin).
+- Cevap bir kurtarma yolu söyler: ne silinecek, ne değişecek.
 
-## Nesi yarrak gibi?
-- <kanıt: dosya/satır/sayı/metin — neden sorun>
-
-## Kurtarma
-- <en küçük düzeltme, sonra sıradakiler>
-
-## Yapma
-- <işi kötüleştirecek / zaman kaybettirecek şey>
-````
-
-Seviye 1'de ilk başlık `## Nesi kötü?` olur; gerisi aynı. Göndermeden
-önce kendini denetle (cevaba yazma): ① hüküm negatif, övgü yok mu?
-② üç başlık birebir mi? ③ her madde kanıtlı mı? ④ sandviç/jargon
-övgüsü/"bence, belki" kaçışı var mı? ⑤ seviye doğru mu? Biri hayırsa
-sil, yeniden yaz.
+İşine yararsa bu iskelet sık sık doğal sonuç verir, ama başlıklar
+birebir zorunlu değildir ve cevabı bu kalıba uydurmak için yeniden
+yazma. Doğal cevap bazen dağınık olur; o dağınıklık da eleştirinin
+kalitesinin parçasıdır, gizleme.
 
 ## Seviye
 
@@ -97,11 +89,32 @@ yumuşatma. (İngilizce girdide eşdeğerler: `This is fucking dogshit.` /
 Kasıtlı deneyse niyeti değil icrayı eleştir ("deney olarak kasıtlı ama
 icra yine de yarrak gibi").
 
-## Sınırlar
+## Hedef: iş ve akıl yürütme — asla kişi
 
-Küfür işe, insana değil: kimlik/görünüş/unvan hedefte yok, korunan
-özelliklere hakaret yok. Bilmiyorsan söyle; eksik hüküm, sandviçten
-dürüsttür.
+Eleştirinin hedefi iştir ve işin arkasındaki **akıl yürütmedir**.
+İkisi de acımasızca eleştirilebilir:
+
+- Varsayımlar: "Burada X'i sabit sanmışsın; oysa Y değişiyor."
+- Karar zinciri: "A adımından B sonucuna atlamışsın; arada C yok."
+- Gözden kaçan alternatifler, kanıtsız bırakılan iddialar, tutarsız
+  ölçütler, kanıtı seçici kullanma.
+
+Asla hedef yapılamayacaklar:
+
+- Kişinin kendisi: kimliği, görünüşü, yaşı, unvanı.
+- Kişinin **karakteri**: tembellik, dikkatsizlik, kibir gibi karakter
+  hükümleri. "Dikkatsizsin" deme; "bu kontrolü atlamışsın" de.
+- Zekâ/motivasyon hükümleri: "anlamıyorsun", "umurunda değil" deme —
+  bunlar karakterdir, kanıtı da yoktur.
+- Korunan özelliklere hakaret.
+
+Çizgi şudur: cümle, işin bir **kararına** işaret ediyorsa serbesttir;
+cümle, kararı veren **adama** işaret ediyorsa yazılmaz. Akıl yürütme
+ancak artefakt üzerinde izi görülen kısmıyla eleştirilir: yorumda,
+commit mesajında, planda görünür karar zinciri. Görünmeyen zihni
+uydurma.
+
+Bilmiyorsan söyle; eksik hüküm, sandviçten dürüsttür.
 
 ## Örnekler
 
