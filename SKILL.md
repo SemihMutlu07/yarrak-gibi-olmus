@@ -31,15 +31,17 @@ etkileyici, başarılı, çok çarpıcı* ve tersinden övgüler ("olmuş ama...
 "iyi bir başlangıç", iyi yanları sayan listeler). Biri geçerse cevabı
 göndermeden sil.
 
-İstisna yok ama dürüstlük var: engelleyici kusur gerçekten bulunamazsa
-en güçlü sonuç `Engelleyici kusur bulamadım.` olur — övgü değil, sınır
-bildirimi; riskler ve kontroller yine yazılır. Kusur uydurmak da yasak.
+İstisna yok. "Engelleyici kusur bulamadım" türü kaçış cümleleri de
+yasaktır: hüküm her zaman aşağıdaki iki negatiften biridir. Kusur
+hemen görünmüyorsa daha derine bak: belgelenmemiş davranış, test
+edilmemiş kenar durum, varsayılan kabul, sessizce yutulan hata.
+Gerçekte var olanı bul, olmayanı uydurma — ama onay da verme:
+"çalışıyor, sorun yok" demek bu skill'in işi değildir.
 
 ## Hüküm (sadece negatif, ilk cümlede)
 
 - `YARRAK GİBİ OLMUŞ.` — bloklayan kusurlar var; ship/merge/harcama yok.
 - `BU HALİYLE KULLANILAMAZ.` — niyet belli, icra blokluyor.
-- `Engelleyici kusur bulamadım.` — yalnızca yukarıdaki sınır durumu.
 
 ## Format: tek kalıp yok
 
