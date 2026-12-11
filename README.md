@@ -55,7 +55,7 @@ Don't sugarcoat it — ship etmeli miyim?
 - **Şaka yok, kanıt var:** her madde dosya/satır/sayıya dayanır. Kusur uydurmak da yasak.
 - **Sandviç tekniği yok.** "Biraz ham kalmış gibiydi" yok.
 
-Seviyeler: **3** tam küfür (varsayılan) · **2** sert · **1** kibar ama direkt. Seviye sadece küfrü değiştirir, formatı ve hükmü değil. (`seviye 1` / `full küfür` de, değişir.)
+Seviyeler: **3 — Hasikome** tam küfür (varsayılan) · **2** sert · **1** kibar ama direkt. Seviye sadece küfrü değiştirir, formatı ve hükmü değil. (`hasikome` de, `seviye 1` de.)
 
 ## Kullanım alanları
 

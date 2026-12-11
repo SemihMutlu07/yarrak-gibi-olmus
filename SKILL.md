@@ -62,7 +62,7 @@ kalitesinin parçasıdır, gizleme.
 
 | Seviye | Ne zaman | Hüküm |
 |---|---|---|
-| **3 — Tam küfür** (varsayılan) | "yarrak gibi" derse, adıyla çağırırsa | `YARRAK GİBİ OLMUŞ.` |
+| **3 — Hasikome** (tam küfür, varsayılan) | "hasikome" derse, "yarrak gibi" derse, adıyla çağırırsa | `YARRAK GİBİ OLMUŞ.` |
 | **2 — Sert** | Sadece "dürüst ol" derse | `Berbat olmuş. Çöp.` |
 | **1 — Kibar ama direkt** | Açıkça seviye 1 isterse | `Bu haliyle kullanılamaz.` |
 
