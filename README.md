@@ -1,7 +1,6 @@
 # yarrak-gibi-olmus
 
-Şirketlerdeki **"yarrak gibi olmuş" diyen adam eksikliğini** kapatan skill. Toplantıda herkes "çok çarpıcı, vizyonumuza bir adım daha yaklaştırdı" derken ilk cümlede hükmü veren adam.
-
+Çalıştığınız iş yerinde bunu yapan birisi olmayabilir, ama en azından kuyruğunuzu kovalamak yerine birinin size gerçekleri hatırlatmasını sağlayabilirsiniz, geliştirmeye açıktır, bir elin nesi var 50 agentın sesi var.
 ## Kurulum
 
 Terminalde tek seferde:
